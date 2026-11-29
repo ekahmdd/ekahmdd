@@ -1,6 +1,6 @@
 # Eka Ahmad Wahyudi
 
-Computer Science student at **UIN Malang**, interested in mobile and desktop application development.
+Teknik Informatika student at **UIN Malang**, interested in mobile and desktop application development.
 
 I build projects with Flutter, Dart, and Java while learning how to structure applications, manage data, and write maintainable code.
 
